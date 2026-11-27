@@ -59,6 +59,20 @@ jobs:
               -dname "CN=NetPulse,O=NetPulse,C=US"
           fi
 
+          if [ ! -f "${GITHUB_WORKSPACE}/debug.keystore" ]; then
+            echo "Generating fallback debug keystore..."
+            keytool -genkeypair -v \
+              -storetype PKCS12 \
+              -keystore "${GITHUB_WORKSPACE}/debug.keystore" \
+              -alias androiddebugkey \
+              -storepass android \
+              -keypass android \
+              -keyalg RSA \
+              -keysize 2048 \
+              -validity 10000 \
+              -dname "CN=Android Debug,O=Android,C=US"
+          fi
+
           echo "::add-mask::$STORE_PASS"
           echo "::add-mask::$KEY_PASS"
           echo "KEYSTORE_PATH=$KEYSTORE_FILE" >> "$GITHUB_ENV"
@@ -66,7 +80,7 @@ jobs:
           echo "KEY_PASSWORD=$KEY_PASS" >> "$GITHUB_ENV"
 
       - name: Run unit tests
-        run: gradle :app:testReleaseUnitTest --tests "com.netpulse.utils.SpeedFormatterTest" --tests "com.example.NetPulseEngineTest"
+        run: gradle :app:testDebugUnitTest --tests "com.netpulse.utils.SpeedFormatterTest" --tests "com.example.NetPulseEngineTest"
 
       - name: Build Signed Release AAB
         run: gradle :app:bundleRelease --no-daemon
