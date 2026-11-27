@@ -1,6 +1,8 @@
-# NetPulse (NET-PLUS)
-
 <div align="center">
+
+<img src="app/src/main/res/drawable/ic_netpulse_logo.png" width="128" height="128" alt="NetPulse Brand Logo" style="border-radius: 26px;" />
+
+# NetPulse (NET-PLUS)
 
 [![Build Signed Release APK](https://github.com/dzshowrav/NET-PLUS/actions/workflows/build-signed-apk.yml/badge.svg)](https://github.com/dzshowrav/NET-PLUS/actions/workflows/build-signed-apk.yml)
 [![Android](https://img.shields.io/badge/Android-7.0%2B%20(API%2024%2B)-3DDC84?logo=android&logoColor=white)](https://developer.android.com)
