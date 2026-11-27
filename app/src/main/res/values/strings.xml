@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NetPulse</string>
+    <string name="app_tagline">Notification Speed Meter</string>
+
+    <!-- Notification Channel -->
+    <string name="channel_monitoring_name">NetPulse Monitoring</string>
+    <string name="channel_monitoring_desc">Shows real-time internet download, upload, and combined throughput in the notification panel.</string>
+    <string name="channel_alerts_name">NetPulse Status</string>
+    <string name="channel_alerts_desc">Important notices when background monitoring requires your attention.</string>
+
+    <!-- Notification Actions & Labels -->
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_start_monitoring">Start Monitoring</string>
+    <string name="action_stop_monitoring">Stop Monitoring</string>
+
+    <!-- Monitoring States -->
+    <string name="status_monitoring">Monitoring</string>
+    <string name="status_paused">Paused</string>
+    <string name="status_stopped">Stopped</string>
+    <string name="status_connected">Connected</string>
+    <string name="status_no_internet">No Internet</string>
+    <string name="status_disconnected">Disconnected</string>
+    <string name="status_unavailable">Counters Unavailable</string>
+
+    <!-- Network Types -->
+    <string name="network_wifi">Wi-Fi</string>
+    <string name="network_mobile">Mobile Data</string>
+    <string name="network_ethernet">Ethernet</string>
+    <string name="network_vpn">VPN</string>
+    <string name="network_other">Network</string>
+    <string name="network_none">Offline</string>
+
+    <!-- Main Screen -->
+    <string name="cd_open_settings">Open settings</string>
+    <string name="cd_navigate_back">Navigate back</string>
+    <string name="cd_netpulse_logo">NetPulse emblem</string>
+    <string name="preview_section_title">Live Notification Preview</string>
+    <string name="preview_compact">Compact</string>
+    <string name="preview_expanded">Expanded</string>
+    <string name="system_readiness_title">System &amp; Permissions</string>
+    <string name="permission_notifications_title">Notification Permission</string>
+    <string name="permission_notifications_granted">Allowed — live speed notification can display</string>
+    <string name="permission_notifications_denied">Required on Android 13+ to display live speed in the notification shade</string>
+    <string name="permission_grant_action">Allow</string>
+    <string name="permission_open_settings_action">Open Settings</string>
+    <string name="battery_optimization_title">Battery Optimization</string>
+    <string name="battery_optimization_unrestricted">Unrestricted — reliable background updates</string>
+    <string name="battery_optimization_restricted">Optimized — OEM battery savers may pause background monitoring</string>
+    <string name="battery_guidance_action">Battery Settings</string>
+    <string name="notification_channel_title">Notification Channel</string>
+    <string name="notification_channel_subtitle">Customize visibility, importance, or lockscreen rules in Android</string>
+    <string name="notification_channel_action">Configure</string>
+    <string name="accuracy_disclaimer">Measures device-level traffic via Android TrafficStats. May include local network transfers and is not an ISP benchmark.</string>
+    <string name="boot_resume_title">NetPulse Ready</string>
+    <string name="boot_resume_body">Tap to resume live internet speed monitoring after reboot.</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="settings_section_notification">Notification Display</string>
+    <string name="settings_section_speed">Speed &amp; Units</string>
+    <string name="settings_section_engine">Monitoring &amp; Battery</string>
+    <string name="settings_section_about">System &amp; Info</string>
+    <string name="settings_theme_mode">Theme</string>
+    <string name="settings_dynamic_color">Dynamic Color (Material You)</string>
+    <string name="settings_dynamic_color_desc">Adapt colors from your device wallpaper on Android 12+</string>
+    <string name="settings_notification_style">Notification Style</string>
+    <string name="settings_display_metrics">Displayed Metrics</string>
+    <string name="settings_lockscreen_visibility">Lockscreen Visibility</string>
+    <string name="settings_show_network_type">Show Network Type</string>
+    <string name="settings_show_network_type_desc">Display Wi-Fi, Mobile Data, or Ethernet badge</string>
+    <string name="settings_show_connection_status">Show Connection Status</string>
+    <string name="settings_show_connection_status_desc">Display Connected, No Internet, or Disconnected state</string>
+    <string name="settings_show_status_bar_speed">Dynamic Status Bar Speed Icon</string>
+    <string name="settings_show_status_bar_speed_desc">Render live speed value in the status bar notification icon</string>
+    <string name="settings_speed_unit">Speed Unit</string>
+    <string name="settings_precision">Decimal Precision</string>
+    <string name="settings_sampling_interval">Refresh Interval</string>
+    <string name="settings_low_power_mode">Low-Power Monitoring</string>
+    <string name="settings_low_power_mode_desc">Reduces refresh rate and skips redundant idle notification redraws</string>
+    <string name="settings_auto_start_boot">Auto-Start After Reboot</string>
+    <string name="settings_auto_start_boot_desc">Resume monitoring after device restart unless manually stopped</string>
+    <string name="settings_app_version">NetPulse Notification Edition</string>
+</resources>
